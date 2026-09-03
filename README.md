@@ -1,6 +1,6 @@
 # Task 01: Setup
-git config --global user.name "Raihan Islam"
-git config --global user.email "raihanroo21@gmail.com"
+git config --global user.name ""
+git config --global user.email ""
 git init
 git add README.md
 git commit -m "chore: initial repository setup"
@@ -22,6 +22,6 @@ git add db_fix.conf
 git commit -m "fix: resolve database configuration issue"
 
 # Task 05: Remote Connection
-git remote add origin https://github.com/Raihanroo/bongo-devops-core.git
+git remote add origin
 git push -u origin main
 git push origin feature/system-optimization
